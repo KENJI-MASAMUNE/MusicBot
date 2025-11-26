@@ -186,6 +186,7 @@ async def play(interaction: discord.Interaction, song_query: str):
     ydl_options = {
         "format": "bestaudio[abr<=96]/bestaudio",
         "noplaylist": True,
+        "cookiefile": "cookies.txt",
         "extractor_args": {"youtube": {"player_client": "android"}},
     }
     query = f"ytsearch1:{song_query.strip()}"
@@ -230,6 +231,7 @@ async def playurl(interaction: discord.Interaction, url: str):
     ydl_options = {
         "format": "bestaudio[abr<=96]/bestaudio",
         "noplaylist": True,
+        "cookiefile": "cookies.txt",
         "extractor_args": {
             "youtube": {
                 "player_client": "android",  # Try "android", "web", or "mvp"
